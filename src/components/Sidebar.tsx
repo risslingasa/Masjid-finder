@@ -62,9 +62,11 @@ export function Sidebar({
       <div>
         {/* Brand Header */}
         <div className="mb-6 flex items-center gap-3 px-2 pt-1">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-800 text-white shadow-sm">
-            <Compass className="h-5 w-5" />
-          </div>
+          <img
+            src="/logo.png"
+            alt="Where to Pray? Logo"
+            className="h-10 w-10 shrink-0 rounded-xl bg-emerald-50 object-contain p-0.5 shadow-sm ring-1 ring-emerald-200"
+          />
           <div>
             <h1 className="text-base font-bold leading-tight text-slate-900">
               Where to Pray?

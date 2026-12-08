@@ -1,6 +1,6 @@
 "use client";
 
-import { Crosshair, MapPin, X } from "lucide-react";
+import { Crosshair, X } from "lucide-react";
 import { DAVAO_DEL_NORTE_AREAS } from "@/data/masjids";
 
 interface LocationModalProps {
@@ -44,9 +44,11 @@ export function LocationModal({
         </button>
 
         {/* Top Icon */}
-        <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700">
-          <MapPin className="h-5 w-5" />
-        </div>
+        <img
+          src="/logo.png"
+          alt="Where to Pray? Logo"
+          className="mb-4 h-12 w-12 rounded-2xl bg-emerald-50 object-contain p-1 ring-1 ring-emerald-200"
+        />
 
         <p className="text-[11px] font-bold tracking-wider text-emerald-700 uppercase">
           Where to Pray? • Davao del Norte
